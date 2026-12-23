@@ -1,0 +1,11 @@
+# Local / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Vercel CLI
+.vercel
+
+# Secrets (never commit these)
+.env
+.env.*
